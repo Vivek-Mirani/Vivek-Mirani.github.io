@@ -166,6 +166,16 @@ include:
   - _pages
   - files
 exclude:
+  - CONTRIBUTING.md
+  - README.md
+  - docker-compose.yaml
+  - markdown_generator
+  - scripts
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - _drafts
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
