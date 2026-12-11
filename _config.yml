@@ -26,7 +26,7 @@ author:
   avatar           : "bio-photo-vivek.png"
   name             : "Vivek Mirani"
   pronouns         : # example: "she/her"  
-  bio              : "Efficient ML • Robotics • Optimization. IIT Kharagpur alum, quant strategist at Goldman Sachs."
+  bio              : "Makes expensive things cheaper: LLMs, robots, and the occasional 300K-constraint solver."
   location         : "Bengaluru, India"
   employer         : # "Red Brick University"
   uri              : # URL
