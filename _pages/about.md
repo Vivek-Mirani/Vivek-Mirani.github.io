@@ -35,4 +35,4 @@ More in the [CV](/files/Vivek_Mirani_Resume.pdf).
 
 Basketball, which I played at district level. Brandon Sanderson's books, probably more than is healthy. Hiking, when I can talk friends into it. I also volunteer at animal shelters.
 
-If any of this sounds interesting, say hi. Email is on the left.
+I'm always up for talking about efficient inference, robots, or which Sanderson book you should read first. Say hi, the email's on the left!
