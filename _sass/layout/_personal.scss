@@ -1,0 +1,67 @@
+/* Personal overrides: typography, colour, spacing */
+
+$body-font: "Source Serif 4", Georgia, serif;
+$label-font: "IBM Plex Mono", Menlo, Consolas, monospace;
+
+:root {
+  --global-link-color: #b4532a;
+  --global-link-color-hover: #7f3a1d;
+  --global-link-color-visited: #b4532a;
+  --global-text-color: #2b2b2b;
+}
+html[data-theme="dark"] {
+  --global-link-color: #e39b74;
+  --global-link-color-hover: #f3c2a6;
+  --global-link-color-visited: #e39b74;
+}
+
+body {
+  font-family: $body-font;
+}
+
+.page__content {
+  max-width: 40em;
+  font-size: 1.08em;
+  line-height: 1.7;
+
+  p { margin-bottom: 1.1em; }
+
+  h2 {
+    font-family: $label-font;
+    font-size: 0.8em;
+    font-weight: 500;
+    text-transform: lowercase;
+    letter-spacing: 0.04em;
+    color: #8a8a8a;
+    border-bottom: none;
+    margin: 2.4em 0 0.8em;
+    padding-bottom: 0;
+  }
+  h2::before { content: "// "; }
+
+  ul { padding-left: 1.1em; }
+  li { margin-bottom: 0.45em; }
+
+  a { text-decoration: none; border-bottom: 1px solid currentColor; }
+  a:hover { border-bottom-width: 2px; }
+}
+
+.page__title {
+  font-family: $body-font;
+  font-weight: 600;
+  font-size: 2.1em;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.8em;
+}
+
+.masthead, .greedy-nav a, .author__name, .author__bio, .author__urls {
+  font-family: $label-font;
+}
+.greedy-nav a { font-size: 0.85em; }
+.author__name { font-size: 1.05em; }
+.author__bio { font-size: 0.8em; line-height: 1.5; }
+.author__urls li { font-size: 0.8em; }
+
+.page__content small { font-family: $label-font; font-size: 0.75em; color: var(--global-text-color-light); }
+
+.page__footer, .page__footer-follow, .page__footer-copyright { font-family: $label-font; font-size: 0.8em; }
