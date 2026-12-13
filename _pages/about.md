@@ -17,8 +17,8 @@ Now I'm a quantitative strategist at Goldman Sachs, working on large-scale optim
 
 ## papers
 
-* **GEAR-X: Expanders for Next-Gen KV Cache Compression.** <u>Vivek Mirani</u>\*, Garima Bansal\*, Arindam Biswas, Pabitra Mitra, Amaljith E V. *NeurIPS 2025 Efficient Reasoning Workshop.* [link](https://neurips.cc/virtual/2025/loc/san-diego/126720)
-* **HEX: Merging Heavy-Hitters and Expanders for Adaptive KV Cache Optimization in Long-Context Inference.** Garima Bansal\*, <u>Vivek Mirani</u>\*, Arindam Biswas, Pabitra Mitra, Amaljith E V. *ICLR 2026 submission.* [openreview](https://openreview.net/forum?id=YtBJHVbxf8)
+* **[GEAR-X: Expanders for Next-Gen KV Cache Compression](https://neurips.cc/virtual/2025/loc/san-diego/126720).** <u>Vivek Mirani</u>\*, Garima Bansal\*, Arindam Biswas, Pabitra Mitra, Amaljith E V. *NeurIPS 2025 Efficient Reasoning Workshop.* [[NeurIPS page]](https://neurips.cc/virtual/2025/loc/san-diego/126720)
+* **[HEX: Merging Heavy-Hitters and Expanders for Adaptive KV Cache Optimization in Long-Context Inference](https://openreview.net/forum?id=YtBJHVbxf8).** Garima Bansal\*, <u>Vivek Mirani</u>\*, Arindam Biswas, Pabitra Mitra, Amaljith E V. *ICLR 2026 submission.* [[OpenReview]](https://openreview.net/forum?id=YtBJHVbxf8)
 
 <small>* equal contribution, and equal amounts of late-night debugging</small>
 
